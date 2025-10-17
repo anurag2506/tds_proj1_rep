@@ -16,10 +16,18 @@
       font-size: 4em;
       margin: 0;
     }
+    #container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
   </style>
 </head>
 <body>
-  <h1>Hello World</h1>
+  <div id="container">
+    <h1>Hello World</h1>
+    <p>Updated in round 2</p>
+  </div>
   <script>
     document.body.textContent = "hello world";
   </script>
